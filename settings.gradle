@@ -1,0 +1,2 @@
+rootProject.name = "BK_WALLET"
+include ':app'
